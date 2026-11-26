@@ -1,0 +1,162 @@
+{
+  "bulk-carrier-sea": {
+    "width": 2000,
+    "height": 1499,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAwAA4BaJbACdAEOitoFYAD+4MwH8uyYQp4wdEzHpkDxLcDgaDAq0FClihK87RVpO3kP3DOYAA=="
+  },
+  "cashew-apple": {
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAA4BaJbACdAECiwYNQAD+sja6Dag0364QURfa/23CfXuogArEgqU8/+6No9xtGVqjHFdnjSVGiOQ7KT5uEjIvVFRgAAA="
+  },
+  "cashew-kernels": {
+    "width": 2000,
+    "height": 1333,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJagCdLoAAhtQChfgAMxTtzMZEwqRQBo6oFD6yl813bnePWBtyOdOIx0gSofxTbyDu+/R/o6AMSFkyeLFn7oWUvfit9QM5ByMhtzAAAA="
+  },
+  "cashew-tree": {
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoQAAkAA4BaJagCdB2gApTNvoqt6AAA/uHD571/44ZBzoHdeNQbFo9nz862sHmBUeh09WX5ocweoR5q8BzB0u2LY2t2dugHdGYlDM8wAAA="
+  },
+  "chickpeas": {
+    "width": 2000,
+    "height": 1643,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoQAA0AA4BaJagCdLoAAyByTvDekIAA9hssOgVNI4h8ok3e6JJcm4sqtQgJmjiXH+bdXpIzEglbE5c9ZfujYt128eLYkjAAAAA="
+  },
+  "coal-lumps": {
+    "width": 499,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAQBQCdASoQACkAPu1mp08ppaMiKqwBMB2JaQAOhFuCyBM3mMpdvAR+E1g1LjQmkO4AAP7vxyvEbyT5iyb6TUpZJgufVM/yYBYqQGeJZseXi3wchjmCowRdFJm/cq6SWh0YY6ktCkZMC9Hkt2l3DavB3cBsLAbme34HCDv/032q3MneYO/bd7zAhFSiJPxUTpA5E3YbQTJXcIeoQJGdlJYR490A28UdmTEBSCHTCXmUx6KaXeEwRfzQVTm00olZD0Es8PkcXipcrEOeVLda6Adb4iNzsEL8dAgAAA=="
+  },
+  "coal-shiploader-2": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAsAA4BaJQBOgCHm0VSoQAD+sjsQXbrQ51kanSBl7wNirD6eNvlt7s9p2yNXxL+mdnj3s2928xnRoo7emZhJNSEMdvyAtd1QCsJeQMAAAA=="
+  },
+  "coal-shiploader": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJYgCdAECwh9paZImEgAA/vA6skYg9EHdGddbZ+QAxVW3A9LaqaKiJTMffbmqqgvCTeN28tqJgGl/O00p0pw1+rVCySxlWOCbiYtILKUYlZIF8pKGx4AA"
+  },
+  "coal-team-site": {
+    "width": 499,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoQACkAPulgp02pJaOiNVgIASAdCWIAsOw9sbMtaylum4gSveUV6qSKhOAA/rWf/gBvLeuyn3NfrsAlEwceTEpMQyWnoBra/Vf+f3ZVlZkKnzQ4azc/bj0RHo3sBwSRq+kX9/1phgnDIdkAps+xubz4XIumw/duVSMmblYjNE9tibex/Tw8mwpTfagQbEuMBYv4WgCCEqvCoNfJpx3yY523z3yjZjXvF810ngAA"
+  },
+  "coal-team-yard": {
+    "width": 1280,
+    "height": 499,
+    "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAYAA4BaJZwAArIsaI2NAAD+qubd05jOopZNcIicf2Z9qnQ+gW8Qf4e49434AAA="
+  },
+  "coal-yard-aerial-2": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoQAAsAA4BaJaACdGuAAs3CtU9vIUAA/mFrmAsTt9vW/1iFR8M68nVfISkuSZcftlA+Y6ONGxAAhdrzz8eHHNKRORE5QxB5d5fBJtUAAAA="
+  },
+  "coal-yard-aerial": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoQAAsAA4BaJZgCdGuAAtCXpJjxreAA/sYEHiSdGnwYCIgQJAyg9W1eASwrpmDMh8EgWGsjSVptmRcyyPdfYy12G+WFacvaYYAAAA=="
+  },
+  "container-yard": {
+    "width": 2000,
+    "height": 1334,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJQBOgMVaiFZi8r0AAP5AqPV9PJKwtMAT8MI74qibFqnIXPe9HsALv550hcoBmCybGk+S/nn80OO+YyMHYxoNXdoIYdNACZX8zACbGBcYAZs4b8BigAAA"
+  },
+  "doc-cert-incorporation-clean": {
+    "width": 1572,
+    "height": 2414,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoQABkAPu1iqU2ppaOiMAgBMB2JaQAAW+wvumtX2sQEAAD+8czQVT69OgiYeUPCf2QGCfscVD4e+TC1+Wpv6CmTMAAAAA=="
+  },
+  "doc-cert-tin": {
+    "width": 1621,
+    "height": 2245,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JZQDImCG8fWali60DPRwAAP7v0NiJ0rNH5mllCEqTON/sIPvYj3L+F/kgkkcYYcUyvdDsZphTLIIc0sMAAA=="
+  },
+  "doc-lic-cf-dar-clean": {
+    "width": 1560,
+    "height": 2313,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoQABgAPu1kqk4ppaQiMAgBMB2JaQAAWnVA2ZGoyzdXgAD+8371rHemCuuTQhg8aZ4OPgN98oEJ4B0gKdAj2dhUVFNDl/ygAAAAAA=="
+  },
+  "doc-lic-cf-mtwara-clean": {
+    "width": 1560,
+    "height": 2313,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAwCdASoQABgAPu1iqk4ppaQiMAgBMB2JaQAAWnVA1TDzAAD+8371rHemCuuTQhg8aZ4OZA3bPfKBCeAeNHu/xEfyCBO7tMokXypJaeebsd4AAAA="
+  },
+  "doc-lic-crops": {
+    "width": 1696,
+    "height": 2195,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoQABUAPu1iqk2ppaQiMAgBMB2JZQDCgBuZYVN2TM4pdwAA/urnxGIhtPxp3ROS4KqjUkLcrdoZszUzqMIjw1AF4E0J7maovVM7iwcDZ0fndp669FcCP2jYq6L3rey+Zr8AAA=="
+  },
+  "docs-desk-2": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJQBOgCKs/i+aS3WoAP7VFPeU3rC122xi84Y4XrFIOpyO/nAj2CyTKiZvty5UyJe+5P89HrVRcRKvNGQYEvA3CWHNHJyZPYTLUMmJN+v25ciqAAA="
+  },
+  "docs-desk": {
+    "width": 2512,
+    "height": 1664,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJaACdACRWlImQAAA/uduxiCAlMhuUJq7uvqFVzpa2wSCLX7Xz9FFfNW24oUIlfXMDPAMzhgYu9oTLSDsD6U6UTYAbqaBp4LVQAAA"
+  },
+  "hero-mtwara-shiploader": {
+    "width": 6323,
+    "height": 4176,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJbACdAEQ/ZlKc4XeYAD+kCLFd7WlnVLgIGr1XzO9rgRS3YaXzqNeV5Ifuol7MHlIuQwnes/10XLy54edWyGVkMQc6AAA"
+  },
+  "mtwara-coal-trucks": {
+    "width": 6403,
+    "height": 4095,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAoAA4BaJYgCdAD2CV6u1OIgAAD+51Zz/NlTKXk5ru7NmfWN1Wj7dlsEjUOzpLGHt1vN5O87Ehf39a8eC9D6PehumMt0cFswwG4A"
+  },
+  "pigeon-peas-closeup": {
+    "width": 780,
+    "height": 1040,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwCdABnF0RoNoAD3TgUUkl6Zm5BCbkOAkMytaqPiJSiRObfd2Vn24oTiRFrarhH5eZWw/5OqMQrkBGDIT3QX6e4tyyT4QIcxIxw4+PPECnb3wiEv53rURABEYrws8RzN8QAA"
+  },
+  "pigeon-peas": {
+    "width": 780,
+    "height": 1040,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdMoADP2S2Kbhkyb8gAP4Q4L+uwB6ztg26snVE1jurWDIOMSmXYziFyRdTxFaixRT/xoqOR1Yn4PPUKjHWm59m55r3/QBOGZn+soVgbXCJfzrGYqGhhAAAAA=="
+  },
+  "port-aerial": {
+    "width": 2000,
+    "height": 1333,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJbACdAEOgn1TqWAAAOIHqIWuFK9TZyVBpFtEDsofraCdQ9zsu5c3X/nW2EY/a5mvehTK4PWoOi+J8ACu4+nw9gUO+Y/gAAA="
+  },
+  "ship-berth-aerial": {
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJYgC7ADdSEyyFAD9PTlH1XaGqLzvExJSXGZuSErSRT3OEwBt7SDFf8QFaJP80NFBhjaw1ZTFbAAA"
+  },
+  "ship-tugs": {
+    "width": 2000,
+    "height": 1335,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJYwCdAEGpZ5nEAAA/gGQvfR4gkn2e0wDBCuERYzWnC7cSn1rw2lPS+8Kanh8PmynD0n4hwawZIxAXgFcIAAA"
+  },
+  "soybeans-pods": {
+    "width": 640,
+    "height": 951,
+    "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdAYyKm161l6P/yWMCYgAA/WDSbflideYAUuV4BOcbKoZoe+Zqc+3zTV+jSjQSa2oAbvWf2VL7BiSWEft3OPr1qUeHH/2Q4jnP15pwmkarr9NwCwY1GwuwGGtN1+txueroV2ibNKaI5ypoab11pY/13/u1T9R2BaPkCM4TAfpfRx4rgaAA"
+  },
+  "soybeans": {
+    "width": 2592,
+    "height": 1944,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJaACdACVysZZLwAA/OeScmng9Ec59zIYvkumFYeag5Uajk+u/e4VlsKll1GHbVFU2BFGl83XDvld3GDXd+eAAAA="
+  },
+  "trucks-road": {
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkAA4BaJQBOgCHiErookAD+x+DhqwsZNpGU33Qj/v+rXnUZjxXrswFZDWQ9pUbUAA=="
+  },
+  "warehouse-bags": {
+    "width": 499,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoQACkAPuVipk2pJaOiNVgIASAciWcAwoWoJQAIxij3ZCsdLvKbdephPAAAzh/opUCaQetpEysk+WynMlOZH0C5vbK5Z/WiFTUZKgK1wlYKCxym/xgI9HIZSaU7qJQulgaSwqpLVynbhAuJIJ3pX3l2q8naS/QN1ePdnRQGtypyEL6qnnx1VcEprPlvWoEpDnkL8GAVGMamUJZybFKwqYoeJteohVzkAISQKAAA"
+  },
+  "warehouse-team": {
+    "width": 951,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwAwCdASoQABYAPu1iqU2ppaOiMAgBMB2JbACw7BaV0NIsYEIWoAD+WnbRlCgoTAUVa97ofolwvbaTsgrEktvlL4Ne+zp20PyFyzfaNbJLMQK7pzHj2gDYRfBojIYphZa820fDG7v48m4I9LdqJDgq5jcz0aopFsjZs4w+l1Wc83qnHeiN4bscdwVuIAAA"
+  }
+}

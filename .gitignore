@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# original full-size photos (copies live in the company folder); public/img holds the built WebP files
+/assets/
+/public/video/.master/
