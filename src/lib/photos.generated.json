@@ -4,10 +4,20 @@
     "height": 1499,
     "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAwAA4BaJbACdAEOitoFYAD+4MwH8uyYQp4wdEzHpkDxLcDgaDAq0FClihK87RVpO3kP3DOYAA=="
   },
+  "cargo-hold-sling": {
+    "width": 607,
+    "height": 1080,
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQAwCdASoQAB0APu1iqk2ppaQiMAgBMB2JQBdgBCC/e1WxeTNhhVAA/VL1YQiUHcH3B7kplYazgmxHV6YDJ6xWXnyIbes9rPOrSKt9aoMttUeQUaj5ZF8SwO7wgJIO6lV2WZ6KiLLJpecnuOk/mLZT/sZpEnZ7Fe4EgpIHDlgAAA=="
+  },
   "cashew-apple": {
     "width": 1600,
     "height": 900,
     "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAA4BaJbACdAECiwYNQAD+sja6Dag0364QURfa/23CfXuogArEgqU8/+6No9xtGVqjHFdnjSVGiOQ7KT5uEjIvVFRgAAA="
+  },
+  "cashew-hold-loading": {
+    "width": 810,
+    "height": 1012,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JYgCdMoADDXsfYwCX6AP2BKDoAP7JmEO1C5OQBcCdfdtxgBCXgC9bf6KxdU7OEwM6ZGquRtWVY7bj7Drory0tP4g5ELYMJR2A30OxYBRJl613WPlEkH650mM2eK5F+/MwAA=="
   },
   "cashew-kernels": {
     "width": 2000,
@@ -58,6 +68,11 @@
     "width": 2512,
     "height": 1664,
     "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAgCdASoQAAsAA4BaJZgCdGuAAtCXpJjxreAA/sYEHiSdGnwYCIgQJAyg9W1eASwrpmDMh8EgWGsjSVptmRcyyPdfYy12G+WFacvaYYAAAA=="
+  },
+  "consultation-market-data": {
+    "width": 810,
+    "height": 608,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAAwAA4BaJZwAD4kK52WAswAA+W60bM2Q0Hq0OiDpwlVOAA7wwfJG3XbrBlX3gH4HSxeU4IvmIZqo7k+DH9ngsSwak5u8SX8p5Ar0dMY284V+azsgTN5rFXiN5K23tCAAAA=="
   },
   "container-yard": {
     "width": 2000,
@@ -128,6 +143,11 @@
     "width": 2000,
     "height": 1125,
     "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJYgC7ADdSEyyFAD9PTlH1XaGqLzvExJSXGZuSErSRT3OEwBt7SDFf8QFaJP80NFBhjaw1ZTFbAAA"
+  },
+  "ship-deck-port": {
+    "width": 607,
+    "height": 1080,
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoQAB0APu1iqU2ppaOiMAgBMB2JbACdMoMljDNvt0ad2Se/EqdnYQAA2+rM0mQqEuxJKlKiLXaOLXEBYBQv3AaJtxeyfeNSas+LHedM15H5BevzvzigFkCdY2CMEvUn/1Zuzu/dHmD5JYqJEWrGl/viYJmdLutEfsV3qNyFVApcq++3CNG7r/PmaFCNjqE5CECRwK81lGNYPpvIAAA="
   },
   "ship-tugs": {
     "width": 2000,

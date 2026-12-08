@@ -56,26 +56,44 @@ export default function HomePage() {
       {/* Intro, key facts and the four steps */}
       <section id="intro" className="scroll-mt-24 py-20 md:py-28">
         <div className="container-site">
-          <div className="grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-end">
-            <SectionHeading
-              eyebrow="Marine Tech International"
-              title="Commodities and logistics, handled by one accountable team."
-              text="We buy and export Tanzania's cash crops, store produce and coal until it ships, and clear and forward any cargo through Dar es Salaam, Mtwara and Tanga."
-            />
-            <dl className="reveal grid grid-cols-3 gap-4 border-t border-line pt-6 lg:border-0 lg:pt-0">
-              {[
-                { k: "100,000s", v: "of tonnes we help ship every year" },
-                { k: "3 ports", v: "Dar es Salaam, Mtwara and Tanga" },
-                { k: "2017", v: "Registered in Tanzania" },
-              ].map((f) => (
-                <div key={f.k} className="flex flex-col gap-1.5">
-                  <dt className="order-2 text-[13px] leading-snug text-muted">{f.v}</dt>
-                  <dd className="order-1 font-display text-[1.3rem] font-semibold tracking-tight text-ink sm:text-[1.7rem] md:text-[2.3rem]">
-                    {f.k}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+          <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center lg:gap-16">
+            <div className="flex flex-col gap-10 md:gap-12">
+              <SectionHeading
+                eyebrow="Marine Tech International"
+                title="Commodities and logistics, handled by one accountable team."
+                text="We buy and export Tanzania's cash crops, store produce and coal until it ships, and clear and forward any cargo through Dar es Salaam, Mtwara and Tanga."
+              />
+              {/* Key facts: each in its own column with a divider, so the figures never run together. */}
+              <dl className="reveal grid border-t border-line sm:grid-cols-3 sm:divide-x sm:divide-line">
+                {[
+                  { k: "100,000s", v: "of tonnes we help ship every year" },
+                  { k: "3 ports", v: "Dar es Salaam, Mtwara and Tanga" },
+                  { k: "2017", v: "Registered in Tanzania" },
+                ].map((f) => (
+                  <div
+                    key={f.k}
+                    className="flex items-baseline gap-4 border-b border-line py-4 sm:flex-col sm:gap-2 sm:border-b-0 sm:px-5 sm:pt-6 sm:pb-0 sm:first:pl-0"
+                  >
+                    <dt className="order-2 text-[13px] leading-snug text-muted">{f.v}</dt>
+                    <dd className="order-1 w-28 shrink-0 font-display text-[1.6rem] leading-none font-semibold tracking-tight text-ink sm:w-auto md:text-[1.9rem] xl:text-[2.1rem]">
+                      {f.k}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <figure className="reveal flex flex-col gap-3">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--radius-panel)] lg:aspect-square">
+                <Photo
+                  name="cashew-hold-loading"
+                  alt="Workers in hi-vis vests stowing a wall of jute bags of cashew nuts inside a ship's hold"
+                  fill
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="object-cover object-[50%_30%]"
+                />
+              </div>
+              <figcaption className="text-[13px] text-muted">Bagged cashew being stowed in a ship&apos;s hold</figcaption>
+            </figure>
           </div>
 
           <div className="mt-16 md:mt-20">

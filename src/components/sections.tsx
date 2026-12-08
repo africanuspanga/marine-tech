@@ -446,7 +446,7 @@ export function MapSection() {
 /* Photo gallery                                                        */
 /* ------------------------------------------------------------------ */
 
-export function Gallery({ items }: { items: GalleryItem[] }) {
+export function Gallery({ items, portrait = false }: { items: GalleryItem[]; portrait?: boolean }) {
   // Five photos: one large feature plus four small. Otherwise an even grid.
   const featured = items.length === 5;
   const cols = featured ? "sm:grid-cols-2 lg:grid-cols-4" : items.length === 4 ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3";
@@ -459,7 +459,7 @@ export function Gallery({ items }: { items: GalleryItem[] }) {
           <figure className="flex h-full flex-col gap-3">
             <div
               className={`relative overflow-hidden rounded-[var(--radius-card)] bg-mist ${
-                big ? "aspect-[4/3] lg:aspect-auto lg:min-h-[460px] lg:flex-1" : "aspect-[4/3]"
+                big ? "aspect-[4/3] lg:aspect-auto lg:min-h-[460px] lg:flex-1" : portrait ? "aspect-[4/5] sm:aspect-[3/4]" : "aspect-[4/3]"
               }`}
             >
               <Photo

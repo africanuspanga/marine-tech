@@ -139,7 +139,7 @@ export default async function ServicePage({ params }: PageProps<"/logistics/[slu
           <div className="container-site">
             <SectionHeading eyebrow="On site" title={s.galleryTitle ?? "Where your stock is kept."} />
             <div className="mt-10">
-              <Gallery items={s.gallery} />
+              <Gallery items={s.gallery} portrait={s.galleryPortrait} />
             </div>
           </div>
         </section>

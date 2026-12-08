@@ -165,6 +165,25 @@ export const services: Service[] = [
         { title: "Release & delivery", text: "We follow the cargo through the port and arrange delivery." },
       ],
     },
+    galleryTitle: "From the quay to the hold.",
+    galleryPortrait: true,
+    gallery: [
+      {
+        name: "ship-deck-port",
+        alt: "The deck of a bulk carrier at the quay, with bagged cargo in the open hold and container cranes behind",
+        caption: "Alongside the berth, hold open for loading",
+      },
+      {
+        name: "cargo-hold-sling",
+        alt: "A crane lowers a net sling of bags into a ship's hold while three workers stow the cargo",
+        caption: "Bags lowered by sling and stowed in the hold",
+      },
+      {
+        name: "cashew-hold-loading",
+        alt: "Workers in hi-vis vests stowing a wall of jute bags of cashew nuts inside a ship's hold",
+        caption: "Bagged cashew stowed and tallied, ready to sail",
+      },
+    ],
     faqs: [
       {
         q: "Do you only clear your own cargo?",
@@ -226,8 +245,8 @@ export const services: Service[] = [
       "Trade and logistics consultation in Tanzania: port and route planning, export permits and documents, sourcing regions and harvest timing.",
     heroImage: "docs-desk-2",
     heroAlt: "Shipping documents and a laptop on a desk, with port cranes outside the window",
-    cardImage: "ship-berth-aerial",
-    cardAlt: "Aerial view of a cargo ship at a berth being loaded by gantry cranes",
+    cardImage: "consultation-market-data",
+    cardAlt: "A Marinetech team member presents crop auction data by region on a large screen",
     lead: "Planning a first export from Tanzania, or moving cargo through Dar es Salaam, Mtwara or Tanga? We'll help you plan it properly before money is spent.",
     intro: [
       "Since 2017 we have bought, stored, cleared and shipped cargo through Tanzania's ports. We share that experience with traders, mining companies and buyers who want to get the plan right first.",

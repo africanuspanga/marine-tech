@@ -30,6 +30,8 @@ export type Service = {
   note?: { title: string; text: string };
   gallery?: GalleryItem[];
   galleryTitle?: string;
+  /** Tall phone photos: show the gallery as portrait tiles instead of 4:3. */
+  galleryPortrait?: boolean;
   faqs?: Faq[];
   ctaTitle: string;
   ctaText: string;
