@@ -66,7 +66,7 @@ export default function HomePage() {
               {/* Key facts: each in its own column with a divider, so the figures never run together. */}
               <dl className="reveal grid border-t border-line sm:grid-cols-3 sm:divide-x sm:divide-line">
                 {[
-                  { k: "100,000s", v: "of tonnes we help ship every year" },
+                  { k: "200,000", v: "of tonnes we help ship every year" },
                   { k: "3 ports", v: "Dar es Salaam, Mtwara and Tanga" },
                   { k: "2017", v: "Registered in Tanzania" },
                 ].map((f) => (
