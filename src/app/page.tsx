@@ -75,7 +75,7 @@ export default function HomePage() {
                     className="flex items-baseline gap-4 border-b border-line py-4 sm:flex-col sm:gap-2 sm:border-b-0 sm:px-5 sm:pt-6 sm:pb-0 sm:first:pl-0"
                   >
                     <dt className="order-2 text-[13px] leading-snug text-muted">{f.v}</dt>
-                    <dd className="order-1 w-28 shrink-0 font-display text-[1.6rem] leading-none font-semibold tracking-tight text-ink sm:w-auto md:text-[1.9rem] xl:text-[2.1rem]">
+                    <dd className="order-1 w-32 shrink-0 whitespace-nowrap font-display text-[1.6rem] leading-none font-semibold tracking-tight text-ink sm:w-auto md:text-[1.9rem] xl:text-[2.1rem]">
                       {f.k}
                     </dd>
                   </div>
