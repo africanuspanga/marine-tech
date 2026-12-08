@@ -113,22 +113,22 @@ export const services: Service[] = [
   {
     slug: "clearing-forwarding",
     navLabel: "Clearing & Forwarding",
-    seoTitle: "Clearing & Forwarding in Dar es Salaam & Mtwara",
-    areaServed: ["Dar es Salaam, Tanzania", "Mtwara, Tanzania"],
-    eyebrow: "Logistics · Dar es Salaam & Mtwara",
+    seoTitle: "Clearing & Forwarding in Dar es Salaam, Mtwara & Tanga",
+    areaServed: ["Dar es Salaam, Tanzania", "Mtwara, Tanzania", "Tanga, Tanzania"],
+    eyebrow: "Logistics · Dar es Salaam, Mtwara & Tanga",
     title: "Any cargo. Cleared and moving.",
     short:
-      "Customs, documents and port work for all types of cargo, imports and exports, through Dar es Salaam and Mtwara.",
+      "Customs, documents and port work for all types of cargo, imports and exports, through Dar es Salaam, Mtwara and Tanga.",
     metaDescription:
-      "Licensed clearing and forwarding agent in Dar es Salaam and Mtwara, Tanzania. Customs clearance, permits, port and ICD handling for imports and exports.",
+      "Licensed clearing and forwarding agent serving Dar es Salaam, Mtwara and Tanga ports, Tanzania. Customs clearance, permits, port and ICD handling for imports and exports.",
     heroImage: "container-yard",
     heroAlt: "Aerial view of a container terminal with rows of stacked shipping containers",
     cardImage: "docs-desk",
     cardAlt: "Shipping documents, a stamped certificate and a laptop on a desk with port cranes outside the window",
-    lead: "We clear and forward all types of cargo, imports and exports, for our own trade and for clients. Licensed in both Dar es Salaam and Mtwara.",
+    lead: "We clear and forward all types of cargo, imports and exports, for our own trade and for clients. We work through Dar es Salaam, Mtwara and Tanga ports.",
     intro: [
       "Clearing is where shipments get stuck: a missing permit, a wrong code, a document that arrives late. Our team prepares entries and documents correctly the first time, and stays on top of the port and terminals until your cargo is released.",
-      "We hold clearing and forwarding licences in Dar es Salaam and Mtwara, so we can handle cargo through either port.",
+      "We are a licensed clearing and forwarding agent serving all three of Tanzania's main ports, Dar es Salaam, Mtwara and Tanga, so we can handle your cargo through whichever port suits it.",
     ],
     featuresTitle: "What we handle",
     features: [
@@ -172,7 +172,7 @@ export const services: Service[] = [
       },
       {
         q: "Which ports do you work through?",
-        a: "Dar es Salaam and Mtwara. We hold a clearing and forwarding licence for each.",
+        a: "All three of Tanzania's main ports: Dar es Salaam, Mtwara and Tanga.",
       },
     ],
     ctaTitle: "Need cargo cleared?",
@@ -228,13 +228,13 @@ export const services: Service[] = [
     heroAlt: "Shipping documents and a laptop on a desk, with port cranes outside the window",
     cardImage: "ship-berth-aerial",
     cardAlt: "Aerial view of a cargo ship at a berth being loaded by gantry cranes",
-    lead: "Planning a first export from Tanzania, or moving cargo through Mtwara or Dar es Salaam? We'll help you plan it properly before money is spent.",
+    lead: "Planning a first export from Tanzania, or moving cargo through Dar es Salaam, Mtwara or Tanga? We'll help you plan it properly before money is spent.",
     intro: [
       "Since 2017 we have bought, stored, cleared and shipped cargo through Tanzania's ports. We share that experience with traders, mining companies and buyers who want to get the plan right first.",
     ],
     featuresTitle: "What we can help with",
     features: [
-      { title: "Port & route planning", text: "Mtwara or Dar es Salaam, and how cargo gets from site to ship." },
+      { title: "Port & route planning", text: "Dar es Salaam, Mtwara or Tanga, and how cargo gets from site to ship." },
       { title: "Permits & documents", text: "Which permits, certificates and documents your cargo needs, and in what order." },
       { title: "Sourcing in Tanzania", text: "Growing regions, seasons and the quality you can expect from each." },
       { title: "Timing", text: "Planning around harvests, vessel schedules and storage, so cargo doesn't wait." },

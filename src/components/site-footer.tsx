@@ -18,8 +18,8 @@ export function SiteFooter() {
           <div className="flex flex-col gap-6">
             <Image src="/brand/logo-white-480.png" alt={site.name} width={196} height={40} unoptimized className="h-9 w-auto self-start" />
             <p className="max-w-sm text-[15px] leading-relaxed text-white/70">
-              Tanzanian crops for buyers around the world, plus storage and clearing &amp; forwarding through Mtwara and
-              Dar es Salaam.
+              Tanzanian crops for buyers around the world, plus storage and clearing &amp; forwarding through Dar es Salaam,
+              Mtwara and Tanga.
             </p>
             <p className="font-display text-sm font-semibold tracking-[0.2em] text-gold">{site.tagline.toUpperCase()}</p>
             <ul className="flex flex-col gap-3 text-[15px]">

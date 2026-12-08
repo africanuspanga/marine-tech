@@ -23,7 +23,7 @@ export const whyUs: Feature[] = [
   },
   {
     title: "Documents done right",
-    text: "Licensed clearing in Dar es Salaam and Mtwara. Permits and entries prepared correctly the first time.",
+    text: "Licensed clearing at Dar es Salaam, Mtwara and Tanga ports. Permits and entries prepared correctly the first time.",
   },
   {
     title: "Fast, clear answers",
@@ -109,11 +109,11 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Can you clear cargo that isn't yours?",
-    a: "Yes. We hold clearing and forwarding licences in Dar es Salaam and Mtwara, and clear all types of cargo for clients: bulk, containers, general cargo, machinery, vehicles and produce, imports and exports.",
+    a: "Yes. We are a licensed clearing and forwarding agent serving Dar es Salaam, Mtwara and Tanga ports, and we clear all types of cargo for clients: bulk, containers, general cargo, machinery, vehicles and produce, imports and exports.",
   },
   {
     q: "Which ports do you work through?",
-    a: "Mtwara for coal and cashew nuts, and Dar es Salaam for pigeon peas, chickpeas, soybeans and other cargo.",
+    a: "All three of Tanzania's main ports: Dar es Salaam, Mtwara and Tanga. Mtwara for coal and cashew nuts, Dar es Salaam for pigeon peas, chickpeas and soybeans, and all three for general cargo clearing.",
   },
   {
     q: "Which crops can I buy from you?",

@@ -94,6 +94,18 @@ export default function ContactPage() {
                 ))}
               </ul>
             </div>
+
+            <div id="careers" className="scroll-mt-24 rounded-2xl bg-card p-5">
+              <h2 className="text-xl font-semibold">Careers at Marine Tech International</h2>
+              <p className="mt-3 text-[15px] leading-relaxed">
+                All official recruitment and job vacancies at Marine Tech International are announced here on our
+                official website. Please ignore{" "}
+                <a href="https://www.cvchapchap.com" className="text-inherit no-underline hover:underline">
+                  job offers
+                </a>{" "}
+                or requests for payment from any other source.
+              </p>
+            </div>
           </aside>
         </div>
       </section>

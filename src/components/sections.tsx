@@ -150,7 +150,7 @@ export function FaqList({ items, name = "faq" }: { items: Faq[]; name?: string }
 /* ------------------------------------------------------------------ */
 
 export function CtaBand({
-  title = "Have cargo heading for Mtwara or Dar es Salaam?",
+  title = "Have cargo heading for Dar es Salaam, Mtwara or Tanga?",
   text = "Tell us what's coming, how much, and when the vessel is due. We'll take it from there.",
   image = "bulk-carrier-sea",
   whatsappMessage,
@@ -400,8 +400,8 @@ export function MapSection() {
         <div className="flex flex-col gap-8">
           <SectionHeading
             eyebrow="Where we work"
-            title="Two ports, and the regions that feed them."
-            text="Coal storage and clearing, and cashew exports, go through Mtwara. Pigeon peas, chickpeas, soybeans and general cargo move through Dar es Salaam."
+            title="Three ports, and the regions that feed them."
+            text="Coal storage and clearing, and cashew exports, go through Mtwara. Pigeon peas, chickpeas, soybeans and general cargo move through Dar es Salaam, and we clear cargo through Tanga too."
           />
           <ul className="reveal grid grid-cols-2 gap-x-6 gap-y-3 text-[14px] sm:grid-cols-4">
             {legend.map((l) => (
@@ -411,7 +411,7 @@ export function MapSection() {
               </li>
             ))}
           </ul>
-          <div className="reveal grid gap-3 sm:grid-cols-2">
+          <div className="reveal grid gap-3 sm:grid-cols-3">
             <div className="rounded-2xl bg-card p-5">
               <p className="text-[13px] font-semibold text-blue">Mtwara Port</p>
               <p className="mt-1 text-[15px] text-ink">Coal storage &amp; clearing, cashew exports, Marinetech Yard</p>
@@ -419,6 +419,10 @@ export function MapSection() {
             <div className="rounded-2xl bg-card p-5">
               <p className="text-[13px] font-semibold text-blue">Dar es Salaam Port</p>
               <p className="mt-1 text-[15px] text-ink">Head office, pulses, soybeans and cargo clearing</p>
+            </div>
+            <div className="rounded-2xl bg-card p-5">
+              <p className="text-[13px] font-semibold text-blue">Tanga Port</p>
+              <p className="mt-1 text-[15px] text-ink">Clearing &amp; forwarding for all types of cargo</p>
             </div>
           </div>
         </div>

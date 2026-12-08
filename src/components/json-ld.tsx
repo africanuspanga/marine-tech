@@ -88,7 +88,7 @@ export function siteJsonLd() {
         ],
         knowsAbout: [
           "Clearing and forwarding in Tanzania",
-          "Customs clearance at Dar es Salaam and Mtwara ports",
+          "Customs clearance at Dar es Salaam, Mtwara and Tanga ports",
           "Coal storage at Mtwara Port",
           "Agricultural commodity export",
           ...commodities.map((c) => c.name),

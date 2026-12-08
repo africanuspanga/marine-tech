@@ -57,7 +57,7 @@ export default function AboutPage() {
               built to grow across all cash crops.
             </p>
             <p className="text-[17px] leading-relaxed">
-              Alongside trading, we clear and forward all types of cargo through Dar es Salaam and Mtwara. At Mtwara we
+              Alongside trading, we clear and forward all types of cargo through Dar es Salaam, Mtwara and Tanga. At Mtwara we
               run Marinetech Yard, where coal owners store cargo near the port while they wait for their vessel, and our
               team handles the clearing and the move to the ship.
             </p>
@@ -142,7 +142,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Registration & licences"
             title="Registered, licensed and easy to verify."
-            text="Marinetech International Ltd is incorporated in Tanzania and registered with the Tanzania Revenue Authority. We hold business licences for crop trading and for clearing and forwarding in Dar es Salaam and Mtwara."
+            text="Marinetech International Ltd is incorporated in Tanzania and registered with the Tanzania Revenue Authority. We hold business licences for crop trading and for clearing and forwarding, and serve Dar es Salaam, Mtwara and Tanga ports."
           />
           <ul className="mt-12 grid gap-4 md:grid-cols-2">
             {registrations.map((d) => (

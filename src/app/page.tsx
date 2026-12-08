@@ -30,7 +30,7 @@ export default function HomePage() {
                 {site.headline}
               </h1>
               <p className="mt-6 max-w-lg animate-fade-up text-[17px] leading-relaxed text-white/85 [animation-delay:160ms] md:text-lg">
-                Crop exports, storage, and clearing &amp; forwarding through Mtwara and Dar es Salaam.
+                Crop exports, storage, and clearing &amp; forwarding through Dar es Salaam, Mtwara and Tanga.
               </p>
               <div className="mt-9 flex animate-fade-up flex-wrap gap-3 [animation-delay:240ms]">
                 <ButtonLink href="/contact" size="lg">
@@ -60,12 +60,12 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Marine Tech International"
               title="Commodities and logistics, handled by one accountable team."
-              text="We buy and export Tanzania's cash crops, store produce and coal until it ships, and clear and forward any cargo through Dar es Salaam and Mtwara."
+              text="We buy and export Tanzania's cash crops, store produce and coal until it ships, and clear and forward any cargo through Dar es Salaam, Mtwara and Tanga."
             />
             <dl className="reveal grid grid-cols-3 gap-4 border-t border-line pt-6 lg:border-0 lg:pt-0">
               {[
                 { k: "100,000s", v: "of tonnes we help ship every year" },
-                { k: "2 ports", v: "Mtwara and Dar es Salaam" },
+                { k: "3 ports", v: "Dar es Salaam, Mtwara and Tanga" },
                 { k: "2017", v: "Registered in Tanzania" },
               ].map((f) => (
                 <div key={f.k} className="flex flex-col gap-1.5">
@@ -137,7 +137,7 @@ export default function HomePage() {
               alt="Shipping documents and a stamped certificate on a desk with port cranes outside"
               tag="Logistics"
               title="Clearing & Forwarding"
-              text="Customs, permits and port work for any cargo, in Dar es Salaam and Mtwara."
+              text="Customs, permits and port work for any cargo, in Dar es Salaam, Mtwara and Tanga."
               sizes="(min-width: 1024px) 42vw, 100vw"
             />
             <ImageTile
@@ -189,7 +189,7 @@ export default function HomePage() {
                 tone="light"
                 eyebrow="Why Marinetech"
                 title="A team on the ground at the port, not on a phone far away."
-                text="We're a Tanzanian company with our own yard at Mtwara, licensed clearing teams in both ports and direct links to the growing regions."
+                text="We're a Tanzanian company with our own yard at Mtwara, licensed clearing teams across all three ports and direct links to the growing regions."
               />
               <div className="reveal">
                 <ButtonLink href="/about" variant="white">

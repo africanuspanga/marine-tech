@@ -10,7 +10,7 @@ export function GET() {
   const u = (p: string) => `${site.url}${p}`;
   const body = `# ${site.name}
 
-> ${site.legalName} is a Tanzanian trading and logistics company, incorporated in ${site.registration.incorporated}. It exports Tanzanian cashew nuts, pigeon peas, chickpeas and soybeans, runs crop warehousing and a coal storage yard at Mtwara Port, and provides licensed clearing & forwarding for any cargo through Dar es Salaam and Mtwara ports. Slogan: "${site.tagline}".
+> ${site.legalName} is a Tanzanian trading and logistics company, incorporated in ${site.registration.incorporated}. It exports Tanzanian cashew nuts, pigeon peas, chickpeas and soybeans, runs crop warehousing and a coal storage yard at Mtwara Port, and provides licensed clearing & forwarding for any cargo through Dar es Salaam, Mtwara and Tanga ports. Slogan: "${site.tagline}".
 
 Contact: phone and WhatsApp ${site.phone} (all quote requests go to this WhatsApp number), email ${site.email}, ${site.poBox}, Tanzania.
 

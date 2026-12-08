@@ -44,7 +44,7 @@ export default function CommoditiesPage() {
         <div className="container-site">
           <SectionHeading
             eyebrow="What we trade"
-            title="Graded, traceable produce, shipped through two ports."
+            title="Graded, traceable produce, shipped through Tanzania's ports."
             text="Specifications are indicative and agreed for each contract. Final quality is confirmed for each lot and can be verified by independent inspection."
           />
           <div className="mt-12">

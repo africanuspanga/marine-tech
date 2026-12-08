@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Logistics in Tanzania",
   description:
-    "Clearing and forwarding in Dar es Salaam and Mtwara, coal storage and port services at Mtwara, crop warehousing and logistics consultation in Tanzania.",
+    "Clearing and forwarding in Dar es Salaam, Mtwara and Tanga, coal storage and port services at Mtwara, crop warehousing and logistics consultation in Tanzania.",
   path: "/logistics",
 });
 
@@ -20,9 +20,9 @@ export default function LogisticsPage() {
       <PageHero
         image="port-aerial"
         alt="Aerial view of a busy port with cranes, stacked containers and the open sea"
-        eyebrow="Logistics · Mtwara & Dar es Salaam"
+        eyebrow="Logistics · Dar es Salaam, Mtwara & Tanga"
         title="From the stockpile to the ship's hold."
-        lead="Storage, clearing and port coordination for coal, crops and general cargo, handled by one licensed team in Mtwara and Dar es Salaam."
+        lead="Storage, clearing and port coordination for coal, crops and general cargo, handled by one licensed team across Dar es Salaam, Mtwara and Tanga."
         crumbs={[
           { label: "Home", href: "/" },
           { label: "Logistics", href: "/logistics" },

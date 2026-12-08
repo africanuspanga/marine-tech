@@ -9,7 +9,7 @@ export const site = {
   headline: "Moving Tanzania’s trade.",
   tagline: "Source · Store · Ship",
   description:
-    "Tanzanian crop exporter and logistics company: cashew, pulses and soybeans, warehousing, coal storage, and clearing & forwarding at Mtwara and Dar es Salaam.",
+    "Tanzanian crop exporter and logistics company: cashew, pulses and soybeans, warehousing, coal storage, and clearing & forwarding at Dar es Salaam, Mtwara and Tanga ports.",
   // One number for calls, WhatsApp and every quote request.
   phone: "+255 716 349 630",
   phoneHref: "tel:+255716349630",

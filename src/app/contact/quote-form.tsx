@@ -160,6 +160,7 @@ export function QuoteForm({ defaultService = "", defaultCargo = "" }: { defaultS
             <option value="">Not sure yet</option>
             <option>Mtwara</option>
             <option>Dar es Salaam</option>
+            <option>Tanga</option>
             <option>Other</option>
           </select>
         </Field>
