@@ -63,16 +63,17 @@ export default function HomePage() {
                 title="Commodities and logistics, handled by one accountable team."
                 text="We buy and export Tanzania's cash crops, store produce and coal until it ships, and clear and forward any cargo through Dar es Salaam, Mtwara and Tanga."
               />
-              {/* Key facts: each in its own column with a divider, so the figures never run together. */}
-              <dl className="reveal grid border-t border-line sm:grid-cols-3 sm:divide-x sm:divide-line">
+              {/* Key facts: a 2x2 grid with dividers, so the figures never run together. */}
+              <dl className="reveal grid border-t border-line sm:grid-cols-2">
                 {[
-                  { k: "200,000", v: "of tonnes we help ship every year" },
+                  { k: "100,000", v: "tonnes we ship every year" },
+                  { k: "200,000", v: "tonnes we help ship every year" },
                   { k: "3 ports", v: "Dar es Salaam, Mtwara and Tanga" },
                   { k: "2017", v: "Registered in Tanzania" },
                 ].map((f) => (
                   <div
                     key={f.k}
-                    className="flex items-baseline gap-4 border-b border-line py-4 sm:flex-col sm:gap-2 sm:border-b-0 sm:px-5 sm:pt-6 sm:pb-0 sm:first:pl-0"
+                    className="flex items-baseline gap-4 border-b border-line py-4 sm:flex-col sm:gap-2 sm:py-6 sm:odd:border-r sm:odd:pr-5 sm:even:pl-5 sm:[&:nth-child(n+3)]:border-b-0 sm:[&:nth-child(n+3)]:pb-0"
                   >
                     <dt className="order-2 text-[13px] leading-snug text-muted">{f.v}</dt>
                     <dd className="order-1 w-28 shrink-0 font-display text-[1.6rem] leading-none font-semibold tracking-tight text-ink sm:w-auto md:text-[1.9rem] xl:text-[2.1rem]">
