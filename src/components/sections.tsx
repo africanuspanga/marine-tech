@@ -430,7 +430,7 @@ export function MapSection() {
           {/* eslint-disable-next-line @next/next/no-img-element -- static SVG, no optimisation needed */}
           <img
             src="/map/tz.svg"
-            alt="Map of Tanzania showing growing regions for cashew, pigeon peas, chickpeas and soybeans, and routes to Mtwara and Dar es Salaam ports"
+            alt="Map of Tanzania showing growing regions for cashew, pigeon peas, chickpeas and soybeans, and routes to Dar es Salaam, Mtwara and Tanga ports"
             width={1400}
             height={1160}
             loading="lazy"

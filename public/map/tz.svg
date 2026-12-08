@@ -62,8 +62,11 @@
 <text x="366" y="198" text-anchor="end" font-size="31" font-weight="700" fill="#17143d">Mwanza</text>
 <circle cx="500" cy="220" r="13" fill="#dd6788" stroke="#fff" stroke-width="4"/>
 <text x="524" y="228" text-anchor="start" font-size="31" font-weight="700" fill="#17143d">Simiyu</text>
+<path d="M1040,433 C1130,380 1280,372 1386,368" fill="none" stroke="#5b3f8c" stroke-width="5" stroke-linecap="round" marker-end="url(#ar)"/>
+<g transform="translate(1010,437)"><circle r="24" fill="#17143d" stroke="#fff" stroke-width="4"/><g transform="scale(.95)"><path d="M0,-11 v22 M-8,-5 h16 M-11,4 a11,9 0 0 0 22,0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="0" cy="-13" r="3.5" fill="none" stroke="#fff" stroke-width="3"/></g></g>
 <g transform="translate(1028,612)"><circle r="24" fill="#17143d" stroke="#fff" stroke-width="4"/><g transform="scale(.95)"><path d="M0,-11 v22 M-8,-5 h16 M-11,4 a11,9 0 0 0 22,0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="0" cy="-13" r="3.5" fill="none" stroke="#fff" stroke-width="3"/></g></g>
 <g transform="translate(1118,957)"><circle r="24" fill="#17143d" stroke="#fff" stroke-width="4"/><g transform="scale(.95)"><path d="M0,-11 v22 M-8,-5 h16 M-11,4 a11,9 0 0 0 22,0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="0" cy="-13" r="3.5" fill="none" stroke="#fff" stroke-width="3"/></g></g>
 <text x="1062" y="652" font-size="32" font-weight="800" fill="#17143d">Dar es Salaam</text><text x="1062" y="682" font-size="20" font-weight="700" fill="#1a6fb0" letter-spacing="1.5">HEAD OFFICE</text><text x="1062" y="708" font-size="20" font-weight="700" fill="#1a6fb0" letter-spacing="1.5">PULSES, SOY &amp; CARGO</text>
 <text x="1152" y="997" font-size="29" font-weight="800" fill="#17143d">Mtwara port</text><text x="1152" y="1027" font-size="20" font-weight="700" fill="#c4841a" letter-spacing="1.5">COAL &amp; CASHEW</text>
+<text x="1100" y="330" font-size="29" font-weight="800" fill="#17143d">Tanga port</text><text x="1100" y="358" font-size="20" font-weight="700" fill="#5b3f8c" letter-spacing="1.5">CARGO CLEARING</text>
 </svg>
