@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "About us",
   description:
-    "Tanzanian trading and logistics company, incorporated in 2017, with offices in Dar es Salaam and Mtwara, licensed for crop trading and clearing & forwarding.",
+    "Tanzanian trading and logistics company, incorporated in 2017, with offices in Dar es Salaam, Mtwara and Dubai, licensed for crop trading and clearing & forwarding.",
   path: "/about",
 });
 
@@ -18,7 +18,7 @@ const companyFacts = [
   { label: "Legal form", value: "Limited company" },
   { label: "Incorporated", value: site.registration.incorporated },
   { label: "Head office", value: "Dar es Salaam" },
-  { label: "Branch & yard", value: "Mtwara" },
+  { label: "Other offices", value: "Mtwara (branch & yard) · Dubai" },
   { label: "Tax office", value: site.registration.taxOffice },
 ];
 
@@ -57,7 +57,8 @@ export default function AboutPage() {
               built to grow across all cash crops.
             </p>
             <p className="text-[17px] leading-relaxed">
-              Alongside trading, we clear and forward all types of cargo through Dar es Salaam, Mtwara and Tanga. At Mtwara we
+              Alongside trading, we import and export directly, and we clear and forward all types of cargo through Dar es
+              Salaam, Mtwara and Tanga. At Mtwara we
               run Marinetech Yard, where coal owners store cargo near the port while they wait for their vessel, and our
               team handles the clearing and the move to the ship.
             </p>

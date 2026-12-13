@@ -73,6 +73,17 @@ export function siteJsonLd() {
             name: "Marinetech Yard (coal storage)",
             address: { "@type": "PostalAddress", streetAddress: "Mtwara Port", addressLocality: "Mtwara", addressCountry: "TZ" },
           },
+          {
+            "@type": "Place",
+            name: "Dubai office (Marinetech International Limited)",
+            telephone: "+971 4 410 7779",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "3006 Mazaya Business Avenue, Jumeirah Lake Towers",
+              addressLocality: "Dubai",
+              addressCountry: "AE",
+            },
+          },
         ],
         areaServed: [{ "@type": "Country", name: "Tanzania" }, "Worldwide"],
         contactPoint: [

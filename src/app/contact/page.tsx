@@ -89,6 +89,11 @@ export default function ContactPage() {
                       <p className="font-semibold text-ink">{o.name}</p>
                       <p className="text-[15px]">{o.detail}</p>
                       <p className="mt-0.5 text-[13px] text-muted">{o.note}</p>
+                      {"phone" in o && (
+                        <a href={o.phoneHref} className="mt-1 inline-block text-[15px] font-semibold text-blue hover:underline">
+                          {o.phone}
+                        </a>
+                      )}
                     </div>
                   </li>
                 ))}

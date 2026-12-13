@@ -15,7 +15,7 @@ export function GET() {
 Contact: phone and WhatsApp ${site.phone} (all quote requests go to this WhatsApp number), email ${site.email}, ${site.poBox}, Tanzania.
 
 Offices:
-${site.offices.map((o) => `- ${o.name}: ${o.detail} (${o.note})`).join("\n")}
+${site.offices.map((o) => `- ${o.name}: ${o.detail} (${o.note}${"phone" in o ? `, ${o.phone}` : ""})`).join("\n")}
 
 What the company does not do: it does not mine coal and does not run a truck fleet. Coal owners' transporters deliver to Marinetech Yard; Marine Tech stores the coal, clears it for export and coordinates loading.
 

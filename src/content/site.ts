@@ -18,7 +18,7 @@ export const site = {
   poBox: "P.O. Box 79853, Mtwara",
   founded: "2017",
   /** Shown in the sitemap. Update when the content changes. */
-  lastUpdated: "2026-11-26",
+  lastUpdated: "2026-12-13",
   offices: [
     {
       name: "Dar es Salaam office",
@@ -34,6 +34,13 @@ export const site = {
       name: "Marinetech Yard",
       detail: "Mtwara Port",
       note: "Coal storage facility",
+    },
+    {
+      name: "Dubai office",
+      detail: "3006 Mazaya Business Avenue, Jumeirah Lake Towers, Dubai, UAE",
+      note: "Marinetech International Limited",
+      phone: "+971 4 410 7779",
+      phoneHref: "tel:+97144107779",
     },
   ],
   registration: {
